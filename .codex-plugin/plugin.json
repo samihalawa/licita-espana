@@ -19,7 +19,7 @@
     "termsOfServiceURL": "https://aiplugins.megawebs.com/plugins/licita-espana/terms"
   },
   "name": "licita-espana",
-  "version": "0.6.6",
+  "version": "0.6.7",
   "description": "Find public tenders and procurement notices in Spain (licitaciones y contratos públicos de España). Search PLACSP by topic, CPV and deadline, with budgets and official links.",
   "author": {
     "name": "Sami Halawa",
@@ -45,6 +45,263 @@
     "com.openai": {
       "review": {
         "demo_recording_url": "https://github.com/samihalawa/spain-assistant-mcp-apps/releases/download/v0.6.1/spain-hosted-demo.mp4"
+      },
+      "publication": {
+        "translations": {
+          "am": {
+            "subtitle": "የስፔን ጨረታዎች እና ውሎች",
+            "description": "ከቡድንዎ ጋር ለመገምገም በስፔን ውስጥ የህዝብ ጨረታዎችን እና የግዥ እድሎችን ያግኙ። የተፈተሸውን የPLACSP ምግብ መስኮት በርዕስ፣ በCPV ቅድመ-ቅጥያ ወይም በዝቅተኛ የመጨረሻ ቀን ይፈልጉ። የተመለሱ ርዕሶችን፣ አወዳዳሪ አካላትን፣ በጀቶችን እና የታተሙ የመጨረሻ ቀኖችን ከቀጥታ ኦፊሴላዊ አገናኞች ጋር ያወዳድሩ፣ ከዚያም የተመለሰውን ሽፋን በመጠቀም ይቀጥሉ። የተገደበ የምግብ ፍለጋ ሙሉ ብሔራዊ ክምችት አይደለም፣ እና የወደፊት የመጨረሻ ቀን ብቻውን ሂደቱ ክፍት መሆኑን አያረጋግጥም። አገናኙ ብቁነትን አያረጋግጥም፣ አይፈርምም ወይም ጨረታ አያስገባም።"
+          },
+          "ar": {
+            "subtitle": "مناقصات إسبانيا وعقود PLACSP",
+            "description": "اعثر على المناقصات العامة وفرص التعاقد الحكومي في إسبانيا لمراجعتها مع فريقك. ابحث ضمن نافذة مفحوصة من موجز PLACSP حسب الموضوع أو بادئة CPV أو الحد الأدنى للموعد النهائي. قارن العناوين والجهات المتعاقدة والميزانيات والمواعيد النهائية المنشورة مع الروابط الرسمية المباشرة، ثم تابع باستخدام بيانات التغطية المعادة. البحث المحدود في الموجز لا يمثل حصراً وطنياً شاملاً، كما أن وجود موعد مستقبلي وحده لا يؤكد أن الإجراء ما زال مفتوحاً. ولا يتحقق الموصل من الأهلية ولا يوقّع العروض أو يقدمها."
+          },
+          "bg-BG": {
+            "subtitle": "Търгове и договори в Испания",
+            "description": "Намирайте обществени поръчки и тръжни възможности в Испания за преглед с вашия екип. Търсете в проверен прозорец на потока PLACSP по тема, префикс CPV или минимален краен срок. Сравнявайте върнатите заглавия, възложители, бюджети и публикувани срокове с преки официални връзки, след което продължете чрез върнатото покритие. Ограниченото търсене в потока не е пълен национален регистър, а бъдещ срок сам по себе си не потвърждава, че процедурата е отворена. Конекторът не удостоверява допустимост, не подписва и не подава оферти."
+          },
+          "bn-BD": {
+            "subtitle": "স্পেনের টেন্ডার ও চুক্তি",
+            "description": "আপনার দলের সাথে পর্যালোচনার জন্য স্পেনের সরকারি দরপত্র ও ক্রয় সংক্রান্ত সুযোগ খুঁজুন। বিষয়, CPV উপসর্গ বা ন্যূনতম সময়সীমা অনুযায়ী PLACSP ফিডের পরীক্ষিত অংশে অনুসন্ধান করুন। সরাসরি সরকারি লিংকসহ শিরোনাম, চুক্তিকারী সংস্থা, বাজেট ও প্রকাশিত সময়সীমা তুলনা করুন এবং প্রদত্ত ফিড কাভারেজ ব্যবহার করে এগিয়ে যান। সীমিত ফিড অনুসন্ধান সম্পূর্ণ জাতীয় তালিকা নয় এবং কেবল ভবিষ্যৎ সময়সীমা থাকলেই প্রক্রিয়াটি খোলা আছে তা নিশ্চিত হয় না। সংযোগকারীটি যোগ্যতা যাচাই, স্বাক্ষর বা দরপত্র জমা দেয় না।"
+          },
+          "bs-BA": {
+            "subtitle": "Tenderi i ugovori u Španiji",
+            "description": "Pronađite javne tendere i prilike za javne nabavke u Španiji za pregled sa svojim timom. Pretražujte pregledani dio PLACSP feeda po temi, CPV prefiksu ili minimalnom roku. Uporedite vraćene nazive, ugovorne organe, budžete i objavljene rokove uz direktne službene linkove, pa nastavite koristeći vraćeni obuhvat. Ograničena pretraga feeda nije potpuni nacionalni registar, a budući rok sam po sebi ne potvrđuje da je postupak otvoren. Konektor ne potvrđuje ispunjenost uslova, ne potpisuje niti predaje ponude."
+          },
+          "ca-ES": {
+            "subtitle": "Licitacions i contractes (ES)",
+            "description": "Troba licitacions públiques i oportunitats de contractació a Espanya per revisar amb el teu equip. Cerca en una finestra inspeccionada del feed PLACSP per tema, prefix CPV o termini mínim. Compara títols, òrgans de contractació, pressupostos i terminis publicats amb enllaços oficials directes, i continua amb la cobertura retornada. Una cerca acotada del feed no és un inventari nacional complet, i una data futura per si sola no confirma que el procediment estigui obert. El connector no confirma elegibilitat, ni signa ni presenta ofertes."
+          },
+          "cs-CZ": {
+            "subtitle": "Španělské tendry a zakázky",
+            "description": "Vyhledávejte veřejné zakázky a tendry ve Španělsku ke kontrole se svým týmem. Hledejte v kontrolovaném okně kanálu PLACSP podle tématu, předpony CPV nebo minimální lhůty. Porovnejte vrácené názvy, zadavatele, rozpočty a zveřejněné lhůty s přímými oficiálními odkazy a pokračujte podle vráceného pokrytí. Omezené prohledání kanálu není úplným národním přehledem a samotné budoucí datum nepotvrzuje, že řízení je otevřené. Konektor neověřuje způsobilost, nepodepisuje ani nepodává nabídky."
+          },
+          "da-DK": {
+            "subtitle": "Spanske udbud og kontrakter",
+            "description": "Find offentlige udbud og indkøbsmuligheder i Spanien til gennemgang med dit team. Søg i et inspiceret vindue af PLACSP-feedet efter emne, CPV-præfiks eller mindste frist. Sammenlign returnerede titler, ordregivende myndigheder, budgetter og offentliggjorte frister med direkte officielle links, og fortsæt via den returnerede dækning. En afgrænset feedsøgning er ikke en fuldstændig national oversigt, og en fremtidig frist alene bekræfter ikke, at et udbud er åbent. Forbindelsen bekræfter ikke egnethed og underskriver eller indsender ikke tilbud."
+          },
+          "de-DE": {
+            "subtitle": "Spanien: Ausschreibungen",
+            "description": "Finden Sie öffentliche Ausschreibungen und Vergabechancen in Spanien zur Prüfung im Team. Durchsuchen Sie ein geprüftes Fenster des PLACSP-Feeds nach Thema, CPV-Präfix oder Mindestfrist. Vergleichen Sie gefundene Titel, Vergabestellen, Budgets und veröffentlichte Fristen mit direkten offiziellen Links und fahren Sie anhand der zurückgegebenen Abdeckung fort. Eine begrenzte Feed-Suche ist kein vollständiges nationales Verzeichnis, und eine zukünftige Frist allein bestätigt kein offenes Verfahren. Der Konnektor prüft keine Eignung, signiert nicht und reicht keine Angebote ein."
+          },
+          "el-GR": {
+            "subtitle": "Διαγωνισμοί & συμβάσεις (ES)",
+            "description": "Εντοπίστε δημόσιους διαγωνισμούς και ευκαιρίες προμηθειών στην Ισπανία για έλεγχο με την ομάδα σας. Αναζητήστε σε ελεγμένο παράθυρο της ροής PLACSP ανά θέμα, πρόθεμα CPV ή ελάχιστη προθεσμία. Συγκρίνετε τίτλους, αναθέτουσες αρχές, προϋπολογισμούς και δημοσιευμένες προθεσμίες με απευθείας επίσημους συνδέσμους και συνεχίστε με την επιστρεφόμενη κάλυψη. Η περιορισμένη αναζήτηση ροής δεν αποτελεί πλήρη εθνικό κατάλογο και μια μελλοντική προθεσμία από μόνη της δεν επιβεβαιώνει ανοιχτή διαδικασία. Ο σύνδεσμος δεν επιβεβαιώνει επιλεξιμότητα, δεν υπογράφει ούτε υποβάλλει προσφορές."
+          },
+          "es-419": {
+            "subtitle": "Licitaciones y contratos",
+            "description": "Encuentra licitaciones públicas y oportunidades de contratación en España para revisar con tu equipo. Busca en una ventana revisada del feed oficial PLACSP por palabra clave, prefijo CPV o fecha límite mínima. Compara títulos, entidades contratantes, presupuestos y plazos publicados con enlaces oficiales directos, y continúa usando la cobertura devuelta. Una búsqueda acotada del feed no cubre todo el inventario nacional, y una fecha futura por sí sola no confirma que el proceso siga abierto. El conector no valida elegibilidad, ni firma ni presenta ofertas."
+          },
+          "es-ES": {
+            "subtitle": "Licitaciones de España",
+            "description": "Encuentra licitaciones y oportunidades de contratación pública en España. Busca en una ventana del feed oficial PLACSP por palabra clave, prefijo CPV o fecha mínima de plazo. Compara títulos, organismos, presupuestos y fechas publicadas, con enlaces a los expedientes oficiales. Continúa con el cursor y los datos de cobertura devueltos. Sirve para localizar anuncios y elegir los pliegos que revisar. La ventana no cubre todas las licitaciones españolas y una fecha futura no confirma por sí sola que el procedimiento esté abierto. El conector no firma ni presenta ofertas."
+          },
+          "et-EE": {
+            "subtitle": "Hispaania hanked ja lepingud",
+            "description": "Leidke Hispaania riigihankeid ja lepinguvõimalusi oma meeskonnaga läbivaatamiseks. Otsige PLACSP-voo kontrollitud aknast teema, CPV-eesliite või minimaalse tähtaja järgi. Võrrelge tagastatud pealkirju, hankijaid, eelarveid ja avaldatud tähtaegu otseste ametlike linkidega ning jätkake tagastatud katvuse abil. Piiratud voootsing ei ole täielik riiklik loend ning tulevane tähtaeg üksi ei kinnita, et menetlus on avatud. Ühendus ei kinnita sobivust ega allkirjasta ega esita pakkumisi."
+          },
+          "fi-FI": {
+            "subtitle": "Espanjan hankinnat ja tarjous",
+            "description": "Löydä Espanjan julkisia tarjouskilpailuja ja hankintamahdollisuuksia tiimisi arvioitavaksi. Hae tarkastetusta PLACSP-syötteen ikkunasta aiheen, CPV-etuliitteen tai vähimmäismääräajan perusteella. Vertaile palautettuja otsikoita, hankintayksiköitä, budjetteja ja julkaistuja määräaikoja suorien virallisten linkkien avulla ja jatka palautetun kattavuuden pohjalta. Rajattu syötehaku ei ole täydellinen kansallinen luettelo, eikä tuleva määräaika yksin vahvista menettelyn olevan avoinna. Liitin ei vahvista kelpoisuutta eikä allekirjoita tai jätä tarjouksia."
+          },
+          "fr-CA": {
+            "subtitle": "Appels d'offres en Espagne",
+            "description": "Trouvez des appels d'offres publics et occasions de marchés en Espagne à examiner avec votre équipe. Recherchez dans une fenêtre inspectée du flux PLACSP par sujet, préfixe CPV ou date limite minimale. Comparez les titres, organismes contractants, budgets et échéances publiées avec des liens officiels directs, puis poursuivez selon la couverture retournée. Une recherche restreinte dans le flux ne constitue pas un répertoire national complet, et une échéance future ne confirme pas à elle seule que la procédure est ouverte. Le connecteur ne valide pas l'admissibilité, ne signe pas et ne dépose pas d'offres."
+          },
+          "fr-FR": {
+            "subtitle": "Appels d'offres en Espagne",
+            "description": "Trouvez des appels d'offres publics et opportunités de marchés en Espagne à analyser avec votre équipe. Recherchez dans une fenêtre inspectée du flux PLACSP par thème, préfixe CPV ou date limite minimale. Comparez les intitulés, pouvoirs adjudicateurs, budgets et délais publiés avec des liens officiels directs, puis poursuivez grâce aux données de couverture retournées. Une recherche bornée dans le flux ne forme pas un inventaire national complet, et une échéance future ne confirme pas à elle seule que la procédure reste ouverte. Le connecteur ne vérifie pas l'éligibilité, ne signe ni ne dépose d'offres."
+          },
+          "gu-IN": {
+            "subtitle": "સ્પેન ટેન્ડર અને કરારો",
+            "description": "તમારી ટીમ સાથે સમીક્ષા કરવા માટે સ્પેનમાં જાહેર ટેન્ડરો અને ખરીદીની તકો શોધો. વિષય, CPV ઉપસર્ગ અથવા ન્યૂનતમ અંતિમ તારીખ દ્વારા PLACSP ફીડની તપાસેલી વિન્ડોમાં શોધો. સીધી સત્તાવાર લિંક્સ સાથે શીર્ષકો, કરાર કરતી સંસ્થાઓ, બજેટ અને પ્રકાશિત સમયમર્યાદાની તુલના કરો અને મળેલ ફીડ કવરેજ સાથે આગળ વધો. મર્યાદિત ફીડ શોધ સંપૂર્ણ રાષ્ટ્રીય યાદી નથી અને માત્ર ભવિષ્યની અંતિમ તારીખથી પ્રક્રિયા ખુલ્લી હોવાની પુષ્ટિ થતી નથી. કનેક્ટર પાત્રતા ચકાસતું નથી, સહી કરતું નથી કે બિડ સબમિટ કરતું નથી."
+          },
+          "hi-IN": {
+            "subtitle": "स्पेन निविदाएँ और अनुबंध",
+            "description": "अपनी टीम के साथ समीक्षा के लिए स्पेन में सार्वजनिक निविदाएँ और खरीद के अवसर खोजें। विषय, CPV उपसर्ग या न्यूनतम समय-सीमा के अनुसार PLACSP फ़ीड की जाँची गई विंडो में खोजें। सीधे आधिकारिक लिंक के साथ शीर्षक, अनुबंध करने वाले निकाय, बजट और प्रकाशित समय-सीमा की तुलना करें और प्राप्त फ़ीड कवरेज के साथ आगे बढ़ें। सीमित फ़ीड खोज संपूर्ण राष्ट्रीय सूची नहीं है और केवल भविष्य की अंतिम तिथि से यह पुष्टि नहीं होती कि प्रक्रिया खुली है। कनेक्टर पात्रता की पुष्टि नहीं करता, न ही बोलियों पर हस्ताक्षर या जमा करता है।"
+          },
+          "hr-HR": {
+            "subtitle": "Natječaji i ugovori u Španj.",
+            "description": "Pronađite javne natječaje i prilike za javnu nabavu u Španjolskoj za pregled sa svojim timom. Pretražujte provjereni raspon PLACSP feeda po temi, CPV prefiksu ili minimalnom roku. Usporedite vraćene nazive, naručitelje, proračune i objavljene rokove s izravnim službenim poveznicama te nastavite koristeći vraćeni obuhvat. Ograničena pretraga feeda nije cjelovit nacionalni popis, a budući rok sam po sebi ne potvrđuje da je postupak otvoren. Konektor ne potvrđuje prihvatljivost, ne potpisuje niti predaje ponude."
+          },
+          "hu-HU": {
+            "subtitle": "Spanyol pályázatok, szerződés",
+            "description": "Keressen spanyolországi közbeszerzési pályázatokat és beszerzési lehetőségeket csapata számára. Keressen a PLACSP-hírfolyam vizsgált tartományában téma, CPV-előtag vagy legkorábbi határidő alapján. Hasonlítsa össze a találatok címét, ajánlatkérőjét, költségvetését és közzétett határidejét közvetlen hivatalos linkekkel, majd folytassa a kapott lefedettségi adatokkal. A korlátozott keresés nem teljes országos leltár, és egy jövőbeli határidő önmagában nem igazolja, hogy az eljárás nyitva áll. A csatlakozó nem igazol jogosultságot, nem ír alá és nem nyújt be ajánlatot."
+          },
+          "hy-AM": {
+            "subtitle": "Իսպանիայի մրցույթներ",
+            "description": "Գտեք Իսպանիայում պետական մրցույթներ և գնումների հնարավորություններ՝ ձեր թիմի հետ ուսումնասիրելու համար։ Որոնեք PLACSP հոսքի ստուգված հատվածում՝ ըստ թեմայի, CPV նախածանցի կամ նվազագույն վերջնաժամկետի։ Համեմատեք վերնագրերը, պատվիրատու մարմինները, բյուջեները և հրապարակված ժամկետները ուղիղ պաշտոնական հղումներով, ապա շարունակեք ընդգրկման տվյալներով։ Սահմանափակ որոնումը ամբողջական ազգային ցանկ չէ, և միայն ապագա ժամկետը չի հաստատում, որ ընթացակարգը բաց է։ Միակցիչը չի հաստատում համապատասխանությունը, չի ստորագրում կամ ներկայացնում հայտեր։"
+          },
+          "id-ID": {
+            "subtitle": "Tender & Kontrak Spanyol",
+            "description": "Temukan tender publik dan peluang pengadaan di Spanyol untuk ditinjau bersama tim Anda. Cari dalam jendela umpan PLACSP yang diperiksa menurut topik, awalan CPV, atau batas waktu minimum. Bandingkan judul, badan pengadaan, anggaran, dan tenggat yang dipublikasikan dengan tautan resmi langsung, lalu lanjutkan memakai cakupan umpan yang dikembalikan. Pencarian umpan terbatas bukan inventaris nasional lengkap, dan tenggat masa depan saja tidak memastikan prosedur masih terbuka. Konektor tidak memastikan kelayakan, menandatangani, atau mengirim penawaran."
+          },
+          "is-IS": {
+            "subtitle": "Spænsk útboð og samningar",
+            "description": "Finndu opinber útboð og innkaupatækifæri á Spáni til að fara yfir með teyminu þínu. Leitaðu í skoðuðum glugga PLACSP-straumsins eftir efni, CPV-forskeyti eða lágmarksfresti. Berðu saman titla, kaupendur, fjárhæðir og birta fresti með beinum opinberum tenglum og haltu áfram út frá uppgefinni þekju. Afmörkuð straumleit er ekki tæmandi landsskrá og framtíðarfrestur einn og sér staðfestir ekki að útboð sé opið. Tengið staðfestir hvorki hæfi né undirritar eða sendir inn tilboð."
+          },
+          "it-IT": {
+            "subtitle": "Gare e appalti in Spagna",
+            "description": "Trova gare pubbliche e opportunità di appalto in Spagna da esaminare con il tuo team. Cerca in una finestra ispezionata del feed PLACSP per argomento, prefisso CPV o scadenza minima. Confronta titoli, stazioni appaltanti, importi e scadenze pubblicate con link ufficiali diretti, poi prosegui usando i dati di copertura restituiti. Una ricerca limitata sul feed non è un inventario nazionale completo e una scadenza futura da sola non conferma che la procedura sia aperta. Il connettore non verifica i requisiti, non firma e non invia offerte."
+          },
+          "ja-JP": {
+            "subtitle": "スペイン公共入札・契約検索",
+            "description": "チームで検討できるスペインの公共入札・調達案件を検索します。トピック、CPVプレフィックス、最短締切日を指定してPLACSPフィードの確認済み範囲を検索し、件名、発注機関、予算、公表締切日を公式直リンク付きで比較して、返却された取得範囲をもとに続きを調査できます。範囲限定のフィード検索は全国網羅ではなく、将来の締切日のみでは手続きが公募中とは確定しません。参加資格の確認、署名、応札提出は行いません。"
+          },
+          "ka-GE": {
+            "subtitle": "ესპანეთის ტენდერები",
+            "description": "იპოვეთ ესპანეთის საჯარო ტენდერები და შესყიდვების შესაძლებლობები თქვენს გუნდთან ერთად განსახილველად. მოძებნეთ PLACSP-ის შემოწმებულ არხში თემის, CPV პრეფიქსის ან მინიმალური ვადის მიხედვით. შეადარეთ სათაურები, შემსყიდველი ორგანოები, ბიუჯეტები და გამოქვეყნებული ვადები პირდაპირი ოფიციალური ბმულებით. არხის შეზღუდული ძიება არ არის სრული ეროვნული რეესტრი და მხოლოდ მომავალი ვადა არ ადასტურებს, რომ პროცედურა ღიაა. კონექტორი არ ამოწმებს უფლებამოსილებას, არ აწერს ხელს და არ აგზავნის წინადადებებს."
+          },
+          "kk": {
+            "subtitle": "Испания тендерлері, шарттар",
+            "description": "Командаңызбен бірге қарау үшін Испаниядағы мемлекеттік тендерлер мен сатып алу мүмкіндіктерін табыңыз. PLACSP арнасының тексерілген бөлігінен тақырып, CPV префиксі немесе ең төменгі мерзім бойынша іздеңіз. Тақырыптарды, тапсырыс беруші органдарды, бюджеттерді және жарияланған мерзімдерді тікелей ресми сілтемелермен салыстырып, қайтарылған қамту арқылы жалғастырыңыз. Шектеулі арна іздеуі толық ұлттық тізілім емес, ал болашақ мерзім ғана рәсімнің ашық екенін растамайды. Коннектор сәйкестікті растамайды, қол қоймайды және өтінім бермейді."
+          },
+          "kn-IN": {
+            "subtitle": "ಸ್ಪೇನ್ ಟೆಂಡರ್‌ಗಳು, ಒಪ್ಪಂದ",
+            "description": "ನಿಮ್ಮ ತಂಡದೊಂದಿಗೆ ಪರಿಶೀಲಿಸಲು ಸ್ಪೇನ್‌ನಲ್ಲಿ ಸಾರ್ವಜನಿಕ ಟೆಂಡರ್‌ಗಳು ಮತ್ತು ಖರೀದಿ ಅವಕಾಶಗಳನ್ನು ಹುಡುಕಿ. ವಿಷಯ, CPV ಪೂರ್ವಪ್ರತ್ಯಯ ಅಥವಾ ಕನಿಷ್ಠ ಗಡುವಿನ ಮೂಲಕ PLACSP ಫೀಡ್‌ನ ಪರಿಶೀಲಿಸಿದ ವಿಭಾಗದಲ್ಲಿ ಹುಡುಕಿ. ನೇರ ಅಧಿಕೃತ ಲಿಂಕ್‌ಗಳೊಂದಿಗೆ ಶೀರ್ಷಿಕೆಗಳು, ಒಪ್ಪಂದ ಸಂಸ್ಥೆಗಳು, ಬಜೆಟ್‌ಗಳು ಮತ್ತು ಪ್ರಕಟಿತ ಗಡುವುಗಳನ್ನು ಹೋಲಿಸಿ ಮತ್ತು ಹಿಂತಿರುಗಿಸಿದ ಫೀಡ್ ವ್ಯಾಪ್ತಿಯೊಂದಿಗೆ ಮುಂದುವರಿಸಿ. ಸೀಮಿತ ಫೀಡ್ ಹುಡುಕಾಟವು ಸಂಪೂರ್ಣ ರಾಷ್ಟ್ರೀಯ ಪಟ್ಟಿಯಲ್ಲ ಮತ್ತು ಭವಿಷ್ಯದ ಗಡುವು ಮಾತ್ರ ಪ್ರಕ್ರಿಯೆ ತೆರೆದಿದೆ ಎಂದು ದೃಢೀಕರಿಸುವುದಿಲ್ಲ. ಕನೆಕ್ಟರ್ ಅರ್ಹತೆಯನ್ನು ದೃಢೀಕರಿಸುವುದಿಲ್ಲ, ಸಹಿ ಮಾಡುವುದಿಲ್ಲ ಅಥವಾ ಬಿಡ್ ಸಲ್ಲಿಸುವುದಿಲ್ಲ."
+          },
+          "ko-KR": {
+            "subtitle": "스페인 공공입찰 및 계약",
+            "description": "팀과 함께 검토할 스페인 공공 입찰 및 조달 기회를 찾아보세요. 주제, CPV 접두사 또는 최소 마감일 기준으로 PLACSP 피드의 조회 구간을 검색해 제목, 발주 기관, 예산, 공고 마감일을 공식 직접 링크와 함께 비교하고 반환된 조회 범위로 이어서 확인할 수 있습니다. 제한된 피드 검색은 전체 국가 목록이 아니며, 미래 마감일만으로 절차 진행 여부가 확정되지는 않습니다. 이 커넥터는 참가 자격 확인, 서명 또는 입찰서 제출을 수행하지 않습니다."
+          },
+          "lt-LT": {
+            "subtitle": "Ispanijos konkursai, sutartys",
+            "description": "Raskite Ispanijos viešuosius pirkimus ir konkursus, kuriuos galite peržiūrėti su savo komanda. Ieškokite patikrintoje PLACSP srauto dalyje pagal temą, CPV priešdėlį arba minimalų terminą. Palyginkite pavadinimus, perkančiąsias organizacijas, biudžetus ir paskelbtus terminus su tiesioginėmis oficialiomis nuorodomis ir tęskite naudodami grąžintą aprėptį. Ribota srauto paieška nėra visas nacionalinis sąrašas, o vien ateities terminas nepatvirtina, kad procedūra atvira. Jungtis netikrina tinkamumo, nepasirašo ir nepateikia pasiūlymų."
+          },
+          "lv-LV": {
+            "subtitle": "Spānijas iepirkumi un līgumi",
+            "description": "Atrodiet Spānijas publiskos iepirkumus un konkursu iespējas pārskatīšanai ar savu komandu. Meklējiet pārbaudītajā PLACSP plūsmas logā pēc tēmas, CPV prefiksa vai minimālā termiņa. Salīdziniet nosaukumus, pasūtītājus, budžetus un publicētos termiņus ar tiešām oficiālām saitēm un turpiniet, izmantojot atgriezto pārklājumu. Ierobežota plūsmas meklēšana nav pilns valsts saraksts, un nākotnes termiņš vien neapstiprina, ka procedūra ir atvērta. Savienotājs nepārbauda atbilstību, neparaksta un neiesniedz piedāvājumus."
+          },
+          "mk-MK": {
+            "subtitle": "Тендери и договори во Шпанија",
+            "description": "Пронајдете јавни тендери и можности за набавки во Шпанија за преглед со вашиот тим. Пребарувајте во проверен дел од каналот PLACSP по тема, CPV префикс или минимален рок. Споредете ги вратените наслови, договорните органи, буџетите и објавените рокови со директни официјални линкови и продолжете со вратениот опфат. Ограниченото пребарување не е целосен национален попис, а иден рок сам по себе не потврдува дека постапката е отворена. Конекторот не потврдува подобност, не потпишува и не поднесува понуди."
+          },
+          "ml-IN": {
+            "subtitle": "സ്പെയിൻ ടെൻഡറുകളും കരാറുകളും",
+            "description": "നിങ്ങളുടെ ടീമുമായി അവലോകനം ചെയ്യുന്നതിനായി സ്പെയിനിലെ പൊതു ടെൻഡറുകളും സംഭരണ അവസരങ്ങളും കണ്ടെത്തുക. വിഷയം, CPV പ്രിഫിക്സ് അല്ലെങ്കിൽ കുറഞ്ഞ സമയപരിധി പ്രകാരം PLACSP ഫീഡിന്റെ പരിശോധിച്ച ഭാഗത്ത് തിരയുക. നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്കുകളോടെ തലക്കെട്ടുകൾ, കരാർ ഏജൻസികൾ, ബജറ്റുകൾ, പ്രസിദ്ധീകരിച്ച സമയപരിധികൾ എന്നിവ താരതമ്യം ചെയ്ത് ലഭിച്ച ഫീഡ് കവറേജ് ഉപയോഗിച്ച് തുടരുക. പരിമിതമായ ഫീഡ് തിരയൽ പൂർണ്ണ ദേശീയ പട്ടികയല്ല, ഭാവിയിലെ അവസാന തീയതി മാത്രം നടപടിക്രമം തുറന്നിരിക്കുന്നുവെന്ന് ഉറപ്പാക്കുന്നില്ല. കണക്ടർ യോഗ്യത പരിശോധിക്കുകയോ ഒപ്പിടുകയോ ബിഡ് സമർപ്പിക്കുകയോ ചെയ്യുന്നില്ല."
+          },
+          "mn-MN": {
+            "subtitle": "Испанийн тендер ба гэрээ",
+            "description": "Багтайгаа хамт хянах Испанийн төрийн тендер болон худалдан авалтын боломжийг олоорой. PLACSP сувгийн шалгасан цонхонд сэдэв, CPV угтвар эсвэл хамгийн бага хугацаагаар хайна уу. Гарчиг, захиалагч байгууллага, төсөв, нийтэлсэн хугацааг шууд албан ёсны холбоостой нь харьцуулж, буцаасан хамрах хүрээгээр үргэлжлүүлээрэй. Хязгаарлагдмал сувгийн хайлт нь үндэсний бүрэн жагсаалт биш бөгөөд ирээдүйн хугацаа дангаараа тендер нээлттэй гэдгийг батлахгүй. Холбогч нь шаардлага хангалтыг батлахгүй, гарын үсэг зурахгүй, санал илгээхгүй."
+          },
+          "mr-IN": {
+            "subtitle": "स्पेन निविदा आणि करार",
+            "description": "तुमच्या टीमसह पुनरावलोकनासाठी स्पेनमधील सार्वजनिक निविदा आणि खरेदीच्या संधी शोधा. विषय, CPV उपसर्ग किंवा किमान अंतिम मुदतीनुसार PLACSP फीडच्या तपासलेल्या भागात शोधा. थेट अधिकृत दुव्यांसह शीर्षके, कंत्राट देणाऱ्या संस्था, अंदाजपत्रक आणि प्रकाशित मुदतींची तुलना करा आणि परत मिळालेल्या कव्हरेजसह पुढे जा. मर्यादित फीड शोध ही संपूर्ण राष्ट्रीय यादी नाही आणि केवळ भविष्यातील अंतिम तारीख प्रक्रिया खुली असल्याची खात्री देत नाही. कनेक्टर पात्रतेची खात्री देत नाही, स्वाक्षरी करत नाही किंवा बोली सादर करत नाही."
+          },
+          "ms-MY": {
+            "subtitle": "Tender & Kontrak Sepanyol",
+            "description": "Cari tender awam dan peluang perolehan di Sepanyol untuk disemak bersama pasukan anda. Cari dalam tetingkap suapan PLACSP yang diperiksa mengikut topik, awalan CPV atau tarikh akhir minimum. Bandingkan tajuk, badan pemerolehan, bajet dan tarikh akhir yang diterbitkan dengan pautan rasmi terus, kemudian teruskan menggunakan liputan suapan yang dikembalikan. Carian suapan terhad bukanlah inventori nasional yang lengkap dan tarikh akhir masa hadapan sahaja tidak mengesahkan prosedur masih dibuka. Penyambung ini tidak mengesahkan kelayakan, menandatangani atau menghantar bidaan."
+          },
+          "my-MM": {
+            "subtitle": "စပိန်တင်ဒါနှင့် စာချုပ်များ",
+            "description": "သင့်အဖွဲ့နှင့်အတူ သုံးသပ်ရန် စပိန်နိုင်ငံရှိ အများပြည်သူဆိုင်ရာ တင်ဒါများနှင့် ဝယ်ယူရေးအခွင့်အလမ်းများကို ရှာဖွေပါ။ ခေါင်းစဉ်၊ CPV ရှေ့ဆက် သို့မဟုတ် အနည်းဆုံးနောက်ဆုံးရက်ဖြင့် PLACSP feed ၏ စစ်ဆေးထားသောအပိုင်းတွင် ရှာဖွေပါ။ တိုက်ရိုက်တရားဝင်လင့်ခ်များဖြင့် ခေါင်းစဉ်၊ အဖွဲ့အစည်း၊ ဘတ်ဂျက်နှင့် နောက်ဆုံးရက်များကို နှိုင်းယှဉ်ပြီး ပြန်ပေးထားသော လွှမ်းခြုံမှုဖြင့် ဆက်လက်လုပ်ဆောင်ပါ။ အကန့်အသတ်ဖြင့် ရှာဖွေမှုသည် တစ်နိုင်ငံလုံးစာရင်း မဟုတ်ဘဲ အနာဂတ်ရက်စွဲတစ်ခုတည်းဖြင့် လုပ်ငန်းစဉ် ဖွင့်ထားကြောင်း အတည်မပြုပါ။ အရည်အချင်းစစ်ခြင်း၊ လက်မှတ်ထိုးခြင်းနှင့် တင်ဒါတင်သွင်းခြင်း မပြုလုပ်ပါ။"
+          },
+          "nb-NO": {
+            "subtitle": "Spanske anbud og kontrakter",
+            "description": "Finn offentlige anbud og innkjøpsmuligheter i Spania som teamet ditt kan vurdere. Søk i et kontrollert utsnitt av PLACSP-strømmen etter emne, CPV-prefiks eller tidligste frist. Sammenlign returnerte titler, oppdragsgivere, budsjetter og kunngjorte frister med direkte offisielle lenker, og fortsett ved hjelp av den returnerte dekningen. Et avgrenset strømsøk er ikke en fullstendig nasjonal oversikt, og en fremtidig frist alene bekrefter ikke at konkurransen er åpen. Koblingen bekrefter ikke kvalifikasjon, signerer ikke og leverer ikke tilbud."
+          },
+          "nl-NL": {
+            "subtitle": "Spaanse aanbestedingen",
+            "description": "Vind openbare aanbestedingen en opdrachten in Spanje om met uw team te beoordelen. Zoek in een geïnspecteerd venster van de PLACSP-feed op onderwerp, CPV-prefix of minimale deadline. Vergelijk gevonden titels, aanbestedende diensten, budgetten en gepubliceerde deadlines met directe officiële links en ga verder met de geretourneerde dekking. Een begrensde feedzoekopdracht is geen volledig nationaal overzicht en een toekomstige deadline alleen bevestigt niet dat een procedure openstaat. De connector bevestigt geen geschiktheid, ondertekent niet en dient geen biedingen in."
+          },
+          "pa": {
+            "subtitle": "ਸਪੇਨ ਟੈਂਡਰ ਅਤੇ ਇਕਰਾਰਨਾਮੇ",
+            "description": "ਆਪਣੀ ਟੀਮ ਨਾਲ ਸਮੀਖਿਆ ਕਰਨ ਲਈ ਸਪੇਨ ਵਿੱਚ ਜਨਤਕ ਟੈਂਡਰ ਅਤੇ ਖਰੀਦ ਦੇ ਮੌਕੇ ਲੱਭੋ। ਵਿਸ਼ੇ, CPV ਪ੍ਰੀਫਿਕਸ ਜਾਂ ਘੱਟੋ-ਘੱਟ ਅੰਤਿਮ ਮਿਤੀ ਅਨੁਸਾਰ PLACSP ਫੀਡ ਦੀ ਜਾਂਚ ਕੀਤੀ ਵਿੰਡੋ ਵਿੱਚ ਖੋਜੋ। ਸਿੱਧੇ ਅਧਿਕਾਰਤ ਲਿੰਕਾਂ ਨਾਲ ਸਿਰਲੇਖ, ਇਕਰਾਰਨਾਮਾ ਸੰਸਥਾਵਾਂ, ਬਜਟ ਅਤੇ ਪ੍ਰਕਾਸ਼ਿਤ ਅੰਤਿਮ ਮਿਤੀਆਂ ਦੀ ਤੁਲਨਾ ਕਰੋ ਅਤੇ ਮਿਲੀ ਕਵਰੇਜ ਨਾਲ ਅੱਗੇ ਵਧੋ। ਸੀਮਤ ਫੀਡ ਖੋਜ ਪੂਰੀ ਰਾਸ਼ਟਰੀ ਸੂਚੀ ਨਹੀਂ ਹੈ ਅਤੇ ਸਿਰਫ਼ ਭਵਿੱਖ ਦੀ ਅੰਤਿਮ ਮਿਤੀ ਪ੍ਰਕਿਰਿਆ ਖੁੱਲ੍ਹੀ ਹੋਣ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰਦੀ। ਕਨੈਕਟਰ ਯੋਗਤਾ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰਦਾ, ਦਸਤਖ਼ਤ ਨਹੀਂ ਕਰਦਾ ਅਤੇ ਬੋਲੀ ਜਮ੍ਹਾਂ ਨਹੀਂ ਕਰਦਾ।"
+          },
+          "pl-PL": {
+            "subtitle": "Przetargi i umowy w Hiszpanii",
+            "description": "Znajduj przetargi publiczne i zamówienia w Hiszpanii do oceny przez swój zespół. Przeszukuj sprawdzony wycinek kanału PLACSP według tematu, prefiksu CPV lub minimalnego terminu. Porównuj zwrócone tytuły, instytucje zamawiające, budżety i opublikowane terminy z bezpośrednimi oficjalnymi linkami, a następnie kontynuuj na podstawie zwróconego zakresu. Ograniczone przeszukanie kanału nie stanowi pełnego krajowego rejestru, a sama przyszła data nie potwierdza otwartości postępowania. Konektor nie potwierdza kwalifikacji, nie podpisuje ani nie składa ofert."
+          },
+          "pt-BR": {
+            "subtitle": "Licitações e contratos (ES)",
+            "description": "Encontre licitações públicas e oportunidades de contratação na Espanha para analisar com sua equipe. Pesquise em uma janela verificada do feed PLACSP por assunto, prefixo CPV ou prazo mínimo. Compare títulos, órgãos contratantes, orçamentos e prazos publicados com links oficiais diretos e continue usando os dados de cobertura retornados. Uma busca limitada no feed não constitui um inventário nacional completo, e um prazo futuro por si só não confirma que o certame esteja aberto. O conector não confirma elegibilidade, não assina nem envia propostas."
+          },
+          "pt-PT": {
+            "subtitle": "Concursos e contratos (ES)",
+            "description": "Encontre concursos públicos e oportunidades de contratação em Espanha para analisar com a sua equipa. Pesquise numa janela verificada do feed PLACSP por tema, prefixo CPV ou prazo mínimo. Compare títulos, entidades adjudicantes, orçamentos e prazos publicados com ligações oficiais diretas e prossiga com os dados de cobertura devolvidos. Uma pesquisa limitada no feed não constitui um inventário nacional completo, e um prazo futuro por si só não confirma que o procedimento esteja aberto. O conector não confirma elegibilidade, não assina nem submete propostas."
+          },
+          "ro-RO": {
+            "subtitle": "Licitații și contracte Spania",
+            "description": "Găsiți licitații publice și oportunități de achiziții din Spania pentru analiză în echipă. Căutați într-o fereastră verificată a fluxului PLACSP după temă, prefix CPV sau termen minim. Comparați titlurile, autoritățile contractante, bugetele și termenele publicate cu linkuri oficiale directe, apoi continuați folosind acoperirea returnată. O căutare limitată în flux nu este un inventar național complet, iar un termen viitor nu confirmă singur că procedura este deschisă. Conectorul nu confirmă eligibilitatea, nu semnează și nu depune oferte."
+          },
+          "ru-RU": {
+            "subtitle": "Тендеры и контракты Испании",
+            "description": "Находите государственные тендеры и закупки в Испании для совместной оценки с командой. Ищите в проверенном окне ленты PLACSP по теме, префиксу CPV или минимальному сроку подачи. Сравнивайте названия, заказчиков, бюджеты и опубликованные сроки по прямым официальным ссылкам, затем продолжайте с учётом возвращённого охвата. Ограниченный поиск по ленте не является полным национальным реестром, а будущая дата сама по себе не подтверждает открытость процедуры. Коннектор не проверяет соответствие требованиям, не подписывает и не подаёт заявки."
+          },
+          "sk-SK": {
+            "subtitle": "Španielske tendre a zákazky",
+            "description": "Vyhľadávajte verejné obstarávania a tendre v Španielsku na posúdenie s vaším tímom. Hľadajte v skontrolovanom okne kanála PLACSP podľa témy, predpony CPV alebo minimálnej lehoty. Porovnajte vrátené názvy, obstarávateľov, rozpočty a zverejnené lehoty s priamymi oficiálnymi odkazmi a pokračujte podľa vráteného pokrytia. Obmedzené prehľadávanie kanála nie je úplným národným zoznamom a samotný budúci termín nepotvrdzuje, že postup je otvorený. Konektor nepotvrdzuje spôsobilosť, nepodpisuje ani nepodáva ponuky."
+          },
+          "sl-SI": {
+            "subtitle": "Španski razpisi in pogodbe",
+            "description": "Poiščite javna naročila in razpisne priložnosti v Španiji za pregled z vašo ekipo. Iščite v pregledanem oknu vira PLACSP po temi, predponi CPV ali najzgodnejšem roku. Primerjajte vrnjene naslove, naročnike, proračune in objavljene roke z neposrednimi uradnimi povezavami ter nadaljujte z vrnjenim obsegom. Omejeno iskanje po viru ni celoten nacionalni seznam, prihodnji rok sam po sebi pa ne potrjuje, da je postopek odprt. Povezovalnik ne potrjuje ustreznosti, ne podpisuje in ne oddaja ponudb."
+          },
+          "so-SO": {
+            "subtitle": "Qandaraasyada & heshiis Spain",
+            "description": "Ka hel Spain qandaraasyada guud iyo fursadaha wax iibsiga si aad kooxdaada ula eegto. Ka raadi daaqad la hubiyay oo ah quudinta PLACSP adigoo adeegsanaya mawduuc, horudhaca CPV ama waqtiga ugu dambeeya ee ugu yar. Isbarbardhig cinwaannada, hay'adaha wax iibsada, miisaaniyadaha iyo waqtiyada la daabacay adigoo haysta xiriiriyeyaal rasmi ah, kadibna sii wad adigoo adeegsanaya daboolista la soo celiyay. Raadinta xaddidan ma aha liis qaran oo dhammaystiran, waqtiga mustaqbalkana keligiis ma xaqiijinayo in habraacu furan yahay. Xiriiriyuhu ma xaqiijiyo u-qalmitaanka, ma saxiixo mana gudbiyo dalabyo."
+          },
+          "sq-AL": {
+            "subtitle": "Tenderat dhe kontratat (ES)",
+            "description": "Gjeni tendera publikë dhe mundësi prokurimi në Spanjë për t'i shqyrtuar me ekipin tuaj. Kërkoni në një dritare të inspektuar të burimit PLACSP sipas temës, prefiksit CPV ose afatit minimal. Krahasoni titujt, autoritetet kontraktuese, buxhetet dhe afatet e publikuara me lidhje të drejtpërdrejta zyrtare, pastaj vazhdoni duke përdorur mbulimin e kthyer. Kërkimi i kufizuar nuk është një inventar i plotë kombëtar dhe një afat i ardhshëm më vete nuk konfirmon se procedura është e hapur. Lidhësi nuk konfirmon përshtatshmërinë, nuk nënshkruan dhe nuk dorëzon oferta."
+          },
+          "sr-RS": {
+            "subtitle": "Тендери и уговори Шпаније",
+            "description": "Пронађите јавне тендере и прилике за набавке у Шпанији за преглед са својим тимом. Претражујте проверени оквир PLACSP фида по теми, CPV префиксу или минималном року. Упоредите враћене називе, наручиоце, буџете и објављене рокове са директним званичним линковима, па наставите према враћеном обухвату. Ограничена претрага фида није потпун национални регистар, а будући рок сам по себи не потврђује да је поступак отворен. Конектор не проверава испуњеност услова, не потписује нити подноси понуде."
+          },
+          "sv-SE": {
+            "subtitle": "Spanska upphandlingar",
+            "description": "Hitta offentliga upphandlingar och anbudsmöjligheter i Spanien att granska med ditt team. Sök i ett kontrollerat fönster av PLACSP-flödet efter ämne, CPV-prefix eller tidigaste sista dag. Jämför returnerade titlar, upphandlande myndigheter, budgetar och publicerade tidsfrister med direkta officiella länkar, och gå vidare med den returnerade täckningen. En avgränsad flödessökning är inte en fullständig nationell förteckning, och en framtida tidsfrist i sig bekräftar inte att upphandlingen är öppen. Kopplingen bekräftar inte behörighet, signerar inte och lämnar inte anbud."
+          },
+          "sw-TZ": {
+            "subtitle": "Zabuni na mikataba ya Spain",
+            "description": "Pata zabuni za umma na fursa za ununuzi nchini Uhispania ili kukagua na timu yako. Tafuta ndani ya dirisha lililokaguliwa la mlisho wa PLACSP kwa mada, kiambishi awali cha CPV au tarehe ya mwisho ya chini kabisa. Linganisha vichwa, taasisi zinazonunua, bajeti na tarehe za mwisho zilizochapishwa pamoja na viungo rasmi vya moja kwa moja, kisha endelea kwa kutumia wigo uliorudishwa. Utafutaji wa mipaka si orodha kamili ya kitaifa, na tarehe ya baadaye pekee haithibitishi kuwa mchakato uko wazi. Kiunganishi hakithibitishi ustahiki, hakisaini wala kuwasilisha zabuni."
+          },
+          "ta-IN": {
+            "subtitle": "ஸ்பெயின் டெண்டர் & ஒப்பந்தம்",
+            "description": "உங்கள் குழுவுடன் மதிப்பாய்வு செய்ய ஸ்பெயினில் உள்ள பொது டெண்டர்கள் மற்றும் கொள்முதல் வாய்ப்புகளைக் கண்டறியவும். தலைப்பு, CPV முன்னொட்டு அல்லது குறைந்தபட்ச காலக்கெடு அடிப்படையில் PLACSP ஊட்டத்தின் சரிபார்க்கப்பட்ட பகுதியில் தேடவும். நேரடி அதிகாரப்பூர்வ இணைப்புகளுடன் தலைப்புகள், ஒப்பந்த அமைப்புகள், பட்ஜெட்டுகள் மற்றும் வெளியிடப்பட்ட காலக்கெடுக்களை ஒப்பிட்டு, கிடைத்த வரம்பைப் பயன்படுத்தித் தொடரவும். வரையறுக்கப்பட்ட தேடல் முழு தேசியப் பட்டியல் அல்ல; எதிர்கால காலக்கெடு மட்டும் செயல்முறை திறந்திருப்பதை உறுதிப்படுத்தாது. தகுதி உறுதிப்படுத்தல், கையொப்பம் அல்லது ஏலச் சமர்ப்பிப்பு இதில் இல்லை."
+          },
+          "te-IN": {
+            "subtitle": "స్పెయిన్ టెండర్లు, ఒప్పందాలు",
+            "description": "మీ బృందంతో సమీక్షించడానికి స్పెయిన్‌లోని ప్రభుత్వ టెండర్లు మరియు కొనుగోలు అవకాశాలను కనుగొనండి. అంశం, CPV ప్రిఫిక్స్ లేదా కనీస గడువు ఆధారంగా PLACSP ఫీడ్ యొక్క పరిశీలించిన విభాగంలో శోధించండి. ప్రత్యక్ష అధికారిక లింక్‌లతో శీర్షికలు, కాంట్రాక్టింగ్ సంస్థలు, బడ్జెట్‌లు మరియు ప్రచురించిన గడువులను పోల్చి, అందిన కవరేజీతో కొనసాగండి. పరిమిత ఫీడ్ శోధన పూర్తి జాతీయ జాబితా కాదు మరియు భవిష్యత్ గడువు మాత్రమే ప్రక్రియ తెరిచి ఉందని నిర్ధారించదు. కనెక్టర్ అర్హతను నిర్ధారించదు, సంతకం చేయదు లేదా బిడ్లను సమర్పించదు."
+          },
+          "th-TH": {
+            "subtitle": "ประมูลและสัญญาภาครัฐสเปน",
+            "description": "ค้นหาประกาศจัดซื้อจัดจ้างและโอกาสประมูลงานภาครัฐในสเปนเพื่อพิจารณาร่วมกับทีมของคุณ ค้นหาภายในช่วงฟีด PLACSP ที่ตรวจสอบแล้วตามหัวข้อ รหัส CPV หรือวันครบกำหนดขั้นต่ำ เปรียบเทียบชื่อโครงการ หน่วยงานผู้ว่าจ้าง งบประมาณ และกำหนดเวลาที่เผยแพร่พร้อมลิงก์ทางการโดยตรง แล้วดำเนินการต่อด้วยข้อมูลขอบเขตที่ส่งกลับมา การค้นหาแบบจำกัดช่วงไม่ใช่บัญชีรวมระดับประเทศทั้งหมด และวันครบกำหนดในอนาคตเพียงอย่างเดียวไม่ได้ยืนยันว่ากระบวนการยังเปิดอยู่ ตัวเชื่อมต่อนี้ไม่ยืนยันคุณสมบัติ ไม่ลงนาม และไม่ยื่นซองเสนอราคา"
+          },
+          "tl": {
+            "subtitle": "Mga tender at kontrata (ES)",
+            "description": "Maghanap ng mga pampublikong tender at oportunidad sa pagkuha sa Spain upang suriin kasama ang iyong team. Maghanap sa sinuring bahagi ng PLACSP feed ayon sa paksa, prefix ng CPV, o pinakamababang deadline. Ikumpara ang mga pamagat, ahensya, badyet, at nakalathalang deadline na may direktang opisyal na link, pagkatapos ay magpatuloy gamit ang saklaw ng feed. Ang limitadong paghahanap ay hindi buong pambansang listahan, at ang petsang nasa hinaharap ay hindi nagpapatunay na bukas ang proseso. Hindi ito nagkukumpirma ng pagiging karapat-dapat, pumipirma, o nagsusumite ng bid."
+          },
+          "tr-TR": {
+            "subtitle": "İspanya ihaleleri ve sözleşme",
+            "description": "Ekibinizle incelemek üzere İspanya'daki kamu ihalelerini ve tedarik fırsatlarını bulun. PLACSP akışının incelenen bir penceresinde konuya, CPV ön ekine veya en erken son tarihe göre arama yapın. Dönen başlıkları, idareleri, bütçeleri ve yayımlanan son tarihleri doğrudan resmî bağlantılarla karşılaştırın ve dönen kapsam bilgileriyle devam edin. Sınırlı bir akış araması eksiksiz ulusal envanter değildir ve gelecekteki bir son tarih tek başına sürecin açık olduğunu doğrulamaz. Bağlayıcı uygunluğu doğrulamaz, teklif imzalamaz veya sunmaz."
+          },
+          "uk-UA": {
+            "subtitle": "Тендери та контракти Іспанії",
+            "description": "Знаходьте державні тендери та закупівлі в Іспанії для перегляду разом із вашою командою. Шукайте в перевіреному вікні стрічки PLACSP за темою, префіксом CPV або мінімальним кінцевим строком. Порівнюйте назви, замовників, бюджети та опубліковані терміни за прямими офіційними посиланнями й продовжуйте, використовуючи повернуте охоплення. Обмежений пошук у стрічці не є повним національним переліком, а майбутній термін сам по собі не підтверджує відкритість процедури. Конектор не підтверджує відповідність, не підписує та не подає пропозиції."
+          },
+          "ur": {
+            "subtitle": "سپین ٹینڈرز اور معاہدے",
+            "description": "اپنی ٹیم کے ساتھ جائزہ لینے کے لیے اسپین میں عوامی ٹینڈرز اور خریداری کے مواقع تلاش کریں۔ موضوع، CPV سابقہ یا کم از کم آخری تاریخ کے لحاظ سے PLACSP فیڈ کی جانچی گئی ونڈو میں تلاش کریں۔ براہ راست سرکاری لنکس کے ساتھ عنوانات، معاہدہ کرنے والے اداروں، بجٹ اور شائع شدہ آخری تاریخوں کا موازنہ کریں اور موصولہ کوریج کے ساتھ آگے بڑھیں۔ محدود فیڈ تلاش مکمل قومی فہرست نہیں ہے اور صرف آئندہ تاریخ اس بات کی تصدیق نہیں کرتی کہ عمل کھلا ہے۔ کنیکٹر اہلیت کی تصدیق نہیں کرتا، دستخط نہیں کرتا اور نہ ہی بولی جمع کراتا ہے۔"
+          },
+          "vi-VN": {
+            "subtitle": "Đấu thầu & hợp đồng TBN",
+            "description": "Tìm các gói thầu công và cơ hội mua sắm tại Tây Ban Nha để cùng nhóm xem xét. Tìm kiếm trong phạm vi đã kiểm tra của nguồn PLACSP theo chủ đề, tiền tố CPV hoặc hạn chót tối thiểu. So sánh tiêu đề, cơ quan mời thầu, ngân sách và thời hạn công bố kèm liên kết chính thức trực tiếp, rồi tiếp tục theo dữ liệu phạm vi trả về. Tìm kiếm giới hạn trong nguồn cấp không phải là danh mục quốc gia đầy đủ, và hạn chót trong tương lai chưa đủ xác nhận hồ sơ đang mở. Trình kết nối không xác nhận đủ điều kiện, không ký hoặc nộp hồ sơ dự thầu."
+          },
+          "zh-CN": {
+            "subtitle": "西班牙公共招标与合同",
+            "description": "查找西班牙的公共招标与采购机会，便于与团队共同评估。可按主题、CPV前缀或最早截止日期检索PLACSP官方数据源的已核查窗口，结合直接官方链接对比项目名称、采购机构、预算及公布截止日期，并依据返回的覆盖范围继续翻页查询。受限的源检索并非完整的全国清单，且未来的截止日期本身不足以确认程序仍处于开放状态。本连接器不确认投标资格，也不签署或提交投标文件。"
+          },
+          "zh-HK": {
+            "subtitle": "西班牙公共招標與合約",
+            "description": "搜尋西班牙的公共招標與採購機會，方便與團隊共同評估。可按主題、CPV前綴或最早截止日期檢索PLACSP官方數據源的已核查視窗，配合直接官方連結對比項目名稱、採購機構、預算及公佈截止日期，並依據返回的覆蓋範圍繼續查詢。受限的數據源檢索並非完整的全國清單，且未來的截止日期本身不足以確認程序仍處於開放狀態。此連接器不確認投標資格，亦不簽署或提交標書。"
+          },
+          "zh-TW": {
+            "subtitle": "西班牙公共招標與合約",
+            "description": "尋找西班牙的公共招標與採購機會，方便與團隊共同評估。可依主題、CPV前綴或最早截止日期檢索PLACSP官方資料源的已查核區間，搭配直接官方連結比較案件名稱、招標機關、預算及公告截止日期，並依回傳的涵蓋範圍繼續查詢。受限的資料源檢索並非完整的全國清單，且未來的截止日期本身不足以確認程序仍處於開放狀態。此連接器不確認投標資格，也不會簽署或提交投標文件。"
+          }
+        },
+        "release_notes": "Added full 63-language OpenAI marketplace translations across all supported locales."
       }
     }
   }
