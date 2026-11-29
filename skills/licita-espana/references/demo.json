@@ -199,6 +199,6 @@
       "Continuation preserves within-page matches. Live feed pages can change; deduplicate stable tender IDs across calls.",
       "These are date-based and unknown-status triage buckets, not confirmation that a call is open, that you qualify or that any filing was submitted."
     ],
-    "notice": "Independent software by Sami Halawa; not an official government service. Verify consequential decisions in the official source."
+    "notice": "Independent software by Agents AI Ltd.; not an official government service. Verify consequential decisions in the official source."
   }
 }

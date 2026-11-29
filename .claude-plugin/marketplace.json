@@ -1,19 +1,19 @@
 {
   "name": "licita-espana",
   "owner": {
-    "name": "Sami Halawa",
+    "name": "Agents AI Ltd.",
     "email": "sami@samihalawa.com"
   },
   "metadata": {
     "description": "Find public tenders and procurement notices in Spain (licitaciones y contratos públicos de España). Search PLACSP by topic, CPV and deadline, with budgets and official links.",
-    "version": "0.6.6"
+    "version": "0.6.8"
   },
   "plugins": [
     {
       "name": "licita-espana",
       "source": "./",
       "description": "Find public tenders and procurement notices in Spain (licitaciones y contratos públicos de España). Search PLACSP by topic, CPV and deadline, with budgets and official links.",
-      "version": "0.6.6"
+      "version": "0.6.8"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "licita-espana",
-  "version": "0.6.7",
+  "version": "0.6.8",
   "description": "Find public tenders and procurement notices in Spain (licitaciones y contratos públicos de España). Search PLACSP by topic, CPV and deadline, with budgets and official links.",
   "author": {
-    "name": "Sami Halawa",
+    "name": "Agents AI Ltd.",
     "email": "sami@samihalawa.com"
   },
   "license": "MIT",
@@ -27,7 +27,7 @@
         "displayName": "Spain Tenders & Contracts",
         "shortDescription": "Spain tenders & contracts",
         "longDescription": "Find public tenders and procurement opportunities in Spain (España) to review with your team. Search an inspected window of the PLACSP feed by topic, CPV prefix or minimum deadline. Compare returned titles, contracting bodies, budgets and published deadlines with direct official links, then continue using the returned feed coverage. A bounded feed search is not a complete national inventory, and a future deadline alone does not confirm a procedure is open. The connector does not confirm eligibility, sign or submit bids.",
-        "developerName": "Sami Halawa",
+        "developerName": "Agents AI Ltd.",
         "category": "Business & Operations",
         "capabilities": [],
         "defaultPrompt": [

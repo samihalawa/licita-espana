@@ -1,10 +1,10 @@
 {
   "name": "licita-espana",
   "displayName": "Spain Tenders & Contracts",
-  "version": "0.6.7",
+  "version": "0.6.8",
   "description": "Find public tenders and procurement notices in Spain (licitaciones y contratos públicos de España). Search PLACSP by topic, CPV and deadline, with budgets and official links.",
   "author": {
-    "name": "Sami Halawa",
+    "name": "Agents AI Ltd.",
     "email": "sami@samihalawa.com"
   },
   "license": "MIT",
